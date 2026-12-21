@@ -35,7 +35,7 @@ export default function Aplicativos() {
     { name: 'Fluid', logo: '/images/apps/fluid.png', type: 'standard', plans: ['400 Mega', '600 Mega', '800 Mega'] },
     { name: 'Hub Vantagens', logo: '/images/apps/hub-vantagens.png', type: 'standard', plans: ['400 Mega', '600 Mega', '800 Mega'] },
 
-    // Apps Premium
+    // Apps Top
     { name: 'Smart Content', logo: '/images/apps/smart-content.png', type: 'premium', plans: ['600 Mega', '800 Mega'] },
     { name: 'Ritual Fit', logo: '/images/apps/ritual-fit.png', type: 'premium', plans: ['600 Mega', '800 Mega'] },
     { name: 'Kaspersky Plus (5 licenças)', logo: '/images/apps/kaspersky-plus.png', type: 'premium', plans: ['600 Mega', '800 Mega'] },
@@ -102,11 +102,11 @@ export default function Aplicativos() {
             </div>
           </div>
 
-          {/* Premium Apps */}
+          {/* Apps Top (antiga categoria Premium; o tipo interno continua 'premium') */}
           <div className="animate-fade-in-up animate-delay-200">
             <h3 className="text-xl font-bold text-white mb-6 flex items-center gap-2">
               <span className="w-2 h-2 bg-[#FF1744] rounded-full"></span>
-              Apps Premium (Apps exclusivos para planos "Mais Aplicativos" de 600 e 800 Mega)
+              Apps Top (Apps exclusivos para planos "Mais Aplicativos" de 600 e 800 Mega)
             </h3>
             <div className="grid grid-cols-3 md:grid-cols-4 lg:grid-cols-8 gap-4">
               {premiumApps.map((app, i) => (

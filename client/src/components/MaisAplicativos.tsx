@@ -80,7 +80,7 @@ export default function MaisAplicativos() {
       popular: true,
       appsStandard: 1,
       appsPremium: 1,
-      features: ['600 Mbps de velocidade', 'Escolha 1 App Standard + 1 Premium', 'Instalação grátis*']
+      features: ['600 Mbps de velocidade', 'Escolha 1 App Standard + 1 Top', 'Instalação grátis*']
     },
     {
       velocidade: '800 Mega',
@@ -90,7 +90,7 @@ export default function MaisAplicativos() {
       popular: false,
       appsStandard: 1,
       appsPremium: 1,
-      features: ['800 Mbps de velocidade', 'Escolha 1 App Standard + 1 Premium', 'Instalação grátis*']
+      features: ['800 Mbps de velocidade', 'Escolha 1 App Standard + 1 Top', 'Instalação grátis*']
     },
   ];
 
